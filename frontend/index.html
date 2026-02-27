@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mirror-Bot | Interactive Digital Twin</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&family=Roboto+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="static/css/dashboard.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>Mirror-Bot</h1>
+                <span>Digital Twin AI v2.0</span>
+            </div>
+
+            <div class="health-overview">
+                <h3>Asset Health</h3>
+                <div id="traffic-light" class="traffic-light green"></div>
+                <p id="health-label">SYSTEM HEALTHY</p>
+            </div>
+
+            <nav class="stats">
+                <div class="stat-card">
+                    <span class="label">VIBRATION</span>
+                    <span id="vibration-val" class="value">2.50</span>
+                    <span class="unit">mm/s</span>
+                </div>
+                <div class="stat-card">
+                    <span class="label">TEMPERATURE</span>
+                    <span id="temp-val" class="value">45.0</span>
+                    <span class="unit">°C</span>
+                </div>
+                <div class="stat-card">
+                    <span class="label">PRESSURE</span>
+                    <span id="pressure-val" class="value">6.01</span>
+                    <span class="unit">bar</span>
+                </div>
+            </nav>
+
+            <div class="oee-panel">
+                <h3>Live OEE</h3>
+                <div class="oee-gauge">
+                    <span id="oee-val">94.2%</span>
+                </div>
+                <p>Reduced Downtime: <span class="highlight">70% target reached</span></p>
+            </div>
+        </aside>
+
+        <main class="viewport-container">
+            <header class="viewport-header">
+                <h2>3D Digital Replica & Trajectory Validation</h2>
+                <div class="viewport-controls">
+                    <button id="collision-toggle">Collision Monitor: ON</button>
+                    <button id="anomaly-toggle" class="warning-btn">Trigger Anomaly</button>
+                </div>
+            </header>
+
+            <div id="three-container"></div>
+
+            <div id="alert-console" class="alert-console">
+                <div class="console-header">AI Notification Console</div>
+                <div id="console-logs">
+                    <div class="log-entry system">[SYSTEM]: Digital Twin Synchronization established.</div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="static/js/app.js"></script>
+</body>
+
+</html>
